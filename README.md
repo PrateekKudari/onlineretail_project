@@ -45,7 +45,7 @@ The analysis is performed on the **Online Retail Dataset**, which contains trans
 
 ---
 
-## 🗂 Project Structure
+
 
 
 
